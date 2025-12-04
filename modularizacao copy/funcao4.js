@@ -1,0 +1,2 @@
+const funcao4 = (a,b) => a+b
+export default funcao4

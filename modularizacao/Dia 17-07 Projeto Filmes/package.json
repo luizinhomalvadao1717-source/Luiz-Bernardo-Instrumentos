@@ -1,0 +1,24 @@
+{
+  "name": "dia-17-07-projeto-filmes",
+  "version": "1.0.0",
+  "description": "Projeto para Filmes",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js",
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "filmes"
+  ],
+  "author": "Luiz Bernardo",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.1.0",
+    "mysql2": "^3.14.2",
+    "nodemon": "^3.1.10",
+    "sequelize": "^6.37.7"
+  }
+
+}

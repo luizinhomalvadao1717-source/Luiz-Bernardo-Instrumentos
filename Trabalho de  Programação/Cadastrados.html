@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastrados</title>
+</head>
+<body>
+    <h1>CADASTRADOS 🙋‍♀️</h1>
+    <h2>Clientes que compraram anteriormente</h2>
+    <a href="Index.Html">Início</a>
+    <a href="Cadastrados.html">Cadastrados</a>
+    <a href="Fornecedores.html">Fornecedores</a>
+    <a href="Instrumentos.html">Instrumentos</a>
+    <br>
+    <fieldset>
+    <legend >Dados dos Clientes</legend>
+    <form id="form_clientes">
+        <label for="Nome">Nome</label><br>
+        <input type="text" id="Nome" name="Nome"><br>
+        <label for="Idade">Idade</label><br>
+        <input type="number" id="Idade" name="Idade"><br>
+        <label for="Contato">Contato</label><br>
+        <input type="text" id="Contato" name="Contato"><br>
+        <label for="Nivel">Nível</label><br>
+        <input type="text" id="Nivel" name="Nivel"><br>
+        <button>Salvar</button>
+    </form>
+    <hr>
+    <table border = "1">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Idade</th>
+                <th>Contato</th>
+                <th>Nível</th>
+            </tr>
+        </thead>
+        <tbody id="corpo_tabela">
+
+        </tbody>
+    </table>
+</fieldset>
+</body>
+<script src="Cad.js"></script>
+</html>

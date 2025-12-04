@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fornecedores</title>
+</head>
+<body>
+    <h1>FORNECEDORES DA VELO DE OURO 🏭</h1>
+    <h2>Parcerias que se estabelecem com a nossa empresa</h2>
+    <a href="Index.Html">Início</a>
+    <a href="Cadastrados.html">Cadastrados</a>
+    <a href="Fornecedores.html">Fornecedores</a>
+    <a href="Instrumentos.html">Instrumentos</a>
+    <br>
+    <fieldset>
+    <legend >Dados dos Fornecedores</legend>
+    <form id="form_fornecedor">
+        <label for="Nome">Nome</label><br>
+        <input type="text" id="Nome" name="Nome"><br>
+        <label for="Endereco">Endereço</label><br>
+        <input type="text" id="Endereco" name="Endereco"><br>
+        <label for="Contato">Contato</label><br>
+        <input type="text" id="Contato" name="Contato"><br>
+        <label for="CNPJ">CNPJ</label><br>
+        <input type="text" id="CNPJ" name="CNPJ"><br>
+        <button>Salvar</button>
+    </form>
+    <hr>
+    <table border = "1">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Endereco</th>
+                <th>Contato</th>
+                <th>CNPJ</th>
+            </tr>
+        </thead>
+        <tbody id="corpo_tabela">
+
+        </tbody>
+    </table>
+</fieldset>
+</body>
+<script src="Forn.js"></script>
+</html>

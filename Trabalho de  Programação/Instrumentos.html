@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instrumentos</title>
+</head>
+<body>
+    <h1>INSTRUMENTOS 🎵</h1>
+    <h2>Instrumentos mais vendidos</h2>
+    <a href="Index.Html">Início</a>
+    <a href="Cadastrados.html">Cadastrados</a>
+    <a href="Fornecedores.html">Fornecedores</a>
+    <a href="Instrumentos.html">Instrumentos</a>
+    <br>
+    <fieldset>
+    <legend >Instrumentos vendidos</legend>
+    <form id="form_instrumento">
+        <label for="Nome">Nome</label><br>
+        <input type="text" id="Nome" name="Nome"><br>
+        <label for="Marca">Marca</label><br>
+        <input type="text" id="Marca" name="Marca"><br>
+        <label for="Categoria">Categoria</label><br>
+        <input type="text" id="Categoria" name="Categoria"><br>
+        <label for="Acessorio">Acessórios</label><br>
+        <input type="text" id="Acessorio" name="Acessorio"><br>
+        <button>Salvar</button>
+    </form>
+    <hr>
+    <table border = "1">
+        <thead>
+            <tr>
+                <th>Nome</th>
+                <th>Marca</th>
+                <th>Categoria</th>
+                <th>Acessorio</th>
+            </tr>
+        </thead>
+        <tbody id="corpo_tabela">
+
+        </tbody>
+    </table>
+</fieldset>
+</body>
+<script src="Inst.js"></script>
+</html>
