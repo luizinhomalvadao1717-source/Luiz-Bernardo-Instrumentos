@@ -2,8 +2,8 @@ import { Sequelize } from "sequelize"
 import mysql2 from 'mysql2'
 
 const mysql = new Sequelize({
-    dialect: 'mysql',
-    dialectModule: mysql2,
+    dialect: 'postgres',
+    dialectModule: pg,
     host: 'localhost',
     port: '3306',
     database: 'vel',
